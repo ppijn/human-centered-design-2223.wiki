@@ -95,7 +95,7 @@ Another nice idea could be that you use your voice or (if she can operate it) th
 ## Test round 2 - 26-04-2023 
 
 Feedback on the prototype: 
-* Watch Video
+![30F212BB-D2F9-4F74-9F0F-635D5B419ACA_1_105_c](https://github.com/ppijn/human-centered-design-2223/assets/99165909/396a05bb-a5ce-4dde-9d06-2cd91471323c)
 
 ### Sources: 
 * http://www.dualwriter.com/lesson_6_navigating_documents.html 
