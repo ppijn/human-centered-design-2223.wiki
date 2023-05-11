@@ -30,24 +30,24 @@ _Design a way to navigate, select, cut and paste text using voice and drawing ta
  
 ## Questions test 1: 
 
-1. **How has it worked for you so far? **
+** 1. How has it worked for you so far? **
    Is a hassle now, little contact from brain to arms and legs. Little control.  
-**2. How do you use your drawing tablet? **
+** 2. How do you use your drawing tablet? **
    Uses it as a mouse. Wacom tablet 
-**3. How often do you use your drawing tablet? Do you always have it with you? **
+** 3. How often do you use your drawing tablet? Do you always have it with you? **
    Tablet always has it with her, and so does the voice software. 
-**4. How do you use your pen? Can you do all the moves easily? **
+** 4. How do you use your pen? Can you do all the moves easily? **
    She can move it around, but really uses it as a mouse.  
-**5. Are you comfortable calling out in public? **
+** 5. Are you comfortable calling out in public? **
    Preferably not too much with speech because in public places she doesn't like having to talk a lot in front of others.  
-**6. Are you often in spaces where you have to be quiet? **
-**7. Would you mind if a key on the keyboard could be used as an aid? **
+** 6. Are you often in spaces where you have to be quiet? **
+** 7. Would you mind if a key on the keyboard could be used as an aid? **
    No that would be just fine! Being able to turn speech on and off!  
-**8. Does it have to be with speech? **
+** 8. Does it have to be with speech? **
   Yes, because she can't type, no control over her arms. Navigating by voice is also difficult, but everything else by voice (typing and such) 
   Dragon is the software (Dragon 16). Sometimes she has to fix the messages by hand and type. Turns her voice software on every morning and 
   off in the evening.  
-**9. Contrast may be a little higher? **
+** 9. Contrast may be a little higher? **
   Preferably not that dark. 
   Everything a little bigger. 
 
